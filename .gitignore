@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env
+
+# Dataset (muito pesado)
+data/PlantVillage/
+
+# Modelos treinados
+models/*.pth
+
+# Imagens geradas
+models/*.png
+
+# IDE
+.vscode/
+.idea/
